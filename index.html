@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para ti</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+            background: #ffe5e5; /* rosado suave */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: Arial, sans-serif;
+        }
+
+        .login-container {
+            background: #ffffff;
+            padding: 30px;
+            width: 300px;
+            border-radius: 20px;
+            box-shadow: 0 0 15px rgba(255,0,0,0.2);
+            text-align: center;
+        }
+
+        h2 {
+            color: #cc3b3b; /* rojo suave */
+            margin-bottom: 20px;
+        }
+
+        input {
+            width: 90%;
+            padding: 10px;
+            margin-bottom: 15px;
+            border-radius: 10px;
+            border: 2px solid #cc3b3b;
+        }
+
+        button {
+            width: 95%;
+            padding: 10px;
+            background: #cc3b3b;
+            border: none;
+            color: white;
+            border-radius: 10px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background: #b23232;
+        }
+
+        .msg {
+            margin-top: 10px;
+            color: red;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="login-container">
+        <h2>Acceso Especial ♥</h2>
+
+        <input type="password" id="pass" placeholder="Pista: Ingresa tu nombre C..">
+
+        <button onclick="validar()">Entrar</button>
+
+        <p class="msg" id="msg"></p>
+    </div>
+
+    <script>
+        function validar() {
+            const clave = document.getElementById("pass").value;
+            const msg = document.getElementById("msg");
+
+            if (clave === "Camila") {
+                msg.style.color = "green";
+                msg.innerText = "Acceso concedido mi amor♥";
+
+                setTimeout(() => {
+                    window.location.href = "Cami.html"; 
+                }, 1000);
+
+            } else {
+                msg.style.color = "red";
+                msg.innerText = "Nombre clave incorrecta mivida...";
+            }
+        }
+    </script>
+
+</body>
+</html>
